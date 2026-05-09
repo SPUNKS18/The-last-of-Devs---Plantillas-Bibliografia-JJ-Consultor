@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos</title>
+    <meta name="description" content="Cursos paso a paso investigados y probados para vivir tu Vida">
+    
+    <!-- Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Estilos compartidos -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Estilos específicos de esta página -->
+    <link rel="stylesheet" href="css/cursos.css">
+</head>
+<body>
+
+    <!-- ============================================
+         NAVIGATION BAR (Enlace activo: Cursos)
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">
+                <img src="assets/Logo.png" alt="">
+            </a>
+
+            <ul class="navbar-menu desktop-only">
+                <!-- CAMBIO AQUÍ: biblio ahora es index.html -->
+                <li><a href="cursos.html" class="active">Cursos</a></li>
+                <li><a href="podcast.html">Podcast</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+
+            <button class="navbar-toggle mobile-only" id="menu-toggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobile-menu">
+            <button class="mobile-menu-close" id="menu-close">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <ul>
+                <!-- CAMBIO AQUÍ: biblio ahora es index.html -->
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="podcast.html">Podcast</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION — CURSOS
+         ============================================ -->
+    <header class="hero hero-cursos" id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Programas para cada <br>
+                        <span class="hero-title-accent">paso de tu Vida.</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Mis cursos investigados a fondo, rigurosamente probados y paso a paso 
+                        facilitan vivir tu Vida.
+                    </p>
+
+                    <a href="#populares" class="btn btn-primary">
+                        <span>Ver Programas Populares</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================
+         SECCIÓN: Cursos POPULARES
+         ============================================ -->
+    <section class="section" id="populares">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-fire section-icon"></i>
+                    Cursos Populares
+                </h2>
+                <p class="section-subtitle">
+                    Los cursos más demandados por nuestros clientes
+                </p>
+            </div>
+
+            <div class="cards-grid cards-grid-featured">
+                
+                <!-- TARJETA DESTACADA 1 -->
+                <article class="card card-course card-featured">
+                    <div class="card-badge">Más Vendido</div>
+                    <div class="card-image">
+                        <img src="assets/Cursos.png" alt="Earnable">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CURSO 1</h3>
+                        <p class="card-description">
+                            Sin detalles
+                            por ahora.
+                        </p>
+                        <a href="[URL_EARNABLE]" target="_blank" class="btn btn-primary">
+                            <span>Saber mas</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- TARJETA DESTACADA 2 -->
+                <article class="card card-course card-featured">
+                    <div class="card-image">
+                        <img src="assets/Cursos.png" alt="Find Your Dream Job">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CURSO 2</h3>
+                        <p class="card-description">
+                            Sin detalles
+                            por ahora.
+                        </p>
+                        <a href="[URL_DREAM_JOB]" target="_blank" class="btn btn-primary">
+                            <span>Saber mas</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- TARJETA DESTACADA 3 -->
+                <article class="card card-course card-featured">
+                    <div class="card-badge badge-premium">Premium</div>
+                    <div class="card-image">
+                        <img src="assets/Cursos.png" alt="Money Coaching">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CURSO 3</h3>
+                        <p class="card-description">
+                            Sin detalles
+                            por ahora.
+                        </p>
+                        <a href="[URL_MONEY_COACHING]" target="_blank" class="btn btn-primary">
+                            <span>Saber mas</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN: TODOS LOS PROGRAMAS
+         ============================================ -->
+    <section class="section section-alt" id="todos-los-programas">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-graduation-cap section-icon"></i>
+                    Todos los Cursos
+                </h2>
+                <p class="section-subtitle">
+                    Explora nuestra biblioteca completa de cursos
+                </p>
+            </div>
+
+            <div class="cards-grid" id="courses-grid">
+                
+                <!-- CURSO 1 -->
+                <article class="card card-course">
+                    <div class="card-image">
+                        <img src="assets/Cursos.png" alt="Mental Mastery">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CURSO 1</h3>
+                        <p class="card-description">
+                            Sin detalles
+                            por ahora.
+                        </p>
+                        <a href="[URL_MENTAL_MASTERY]" target="_blank" class="btn btn-secondary">
+                            <span>Saber Más</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- CURSO 2 -->
+                <article class="card card-course">
+                    <div class="card-image">
+                        <img src="assets/Cursos.png" alt="Success Triggers">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CURSO 2</h3>
+                        <p class="card-description">
+                            Sin detalles
+                            por ahora.
+                        </p>
+                        <a href="[URL_SUCCESS_TRIGGERS]" target="_blank" class="btn btn-secondary">
+                            <span>Saber Más</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- CURSO 3 -->
+                <article class="card card-course">
+                    <div class="card-image">
+                        <img src="assets/Cursos.png" alt="Call to Action">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CURSO 3</h3>
+                        <p class="card-description">
+                            Sin detalles
+                            por ahora.
+                        </p>
+                        <a href="[URL_CALL_TO_ACTION]" target="_blank" class="btn btn-secondary">
+                            <span>Saber Más</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- CURSO 4 -->
+                <article class="card card-course card-hidden">
+                    <div class="card-image">
+                        <img src="assets/Cursos.png" alt="6 Figure Consulting">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CURSO 4</h3>
+                        <p class="card-description">
+                            Sin detalles
+                            por ahora.
+                        </p>
+                        <a href="[URL_6_FIGURE]" target="_blank" class="btn btn-secondary">
+                            <span>Saber Más</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- CURSO 5 -->
+                <article class="card card-course card-hidden">
+                    <div class="card-image">
+                        <img src="assets/Cursos.png" alt="Finisher's Formula">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CURSO 5</h3>
+                        <p class="card-description">
+                            Sin detalles
+                            por ahora.
+                        </p>
+                        <a href="[URL_FINISHERS]" target="_blank" class="btn btn-secondary">
+                            <span>Saber Más</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- CURSO 6 -->
+                <article class="card card-course card-hidden">
+                    <div class="card-image">
+                        <img src="assets/Cursos.png" alt="Double Engine Growth">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CURSO 6</h3>
+                        <p class="card-description">
+                            Sin detalles
+                            por ahora.
+                        </p>
+                        <a href="[URL_DOUBLE_ENGINE]" target="_blank" class="btn btn-secondary">
+                            <span>Saber Más</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Botón "Ver Todos" -->
+            <div class="section-footer" id="view-all-container">
+                <button class="btn btn-outline" id="view-all-btn">
+                    <span>Ver Todos los Programas</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/MiniLogo.png" alt="SUCooperative" class="footer-logo">
+                    <p class="footer-copyright">© 2025 SUCooperative. Todos los derechos reservados.</p>
+                    <p class="footer-credit">Plantilla creada por <strong>SUCooperative</strong></p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Recursos</h4>
+                    <ul class="footer-links">
+                        <!-- CAMBIO AQUÍ: biblio ahora es index.html -->
+                        <li><a href="index.html">Sobre mi</a></li>
+                        <li><a href="cursos.html">Cursos</a></li>
+                        <li><a href="podcast.html">Podcast</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Sígueme</h4>
+                    <div class="footer-social">
+                        <a href="[URL_INSTAGRAM]" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="[URL_YOUTUBE]" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/in/diegozorrillagreen/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript compartido -->
+    <script src="js/main.js"></script>
+    
+    <!-- JavaScript específico de cursos -->
+    <script src="js/cursos.js"></script>
+
+</body>
+</html>

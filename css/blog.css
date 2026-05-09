@@ -1,0 +1,206 @@
+/* ============================================
+   ESTILOS ESPECÍFICOS DE LA PÁGINA DE BLOG
+   ============================================ */
+
+/* Hero específico para blog con imagen de fondo */
+.hero-blog {
+    /* El linear-gradient crea la capa oscura (overlay) */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('../assets/Fondo2.png'); /* Asegúrate de que la ruta sea correcta */
+    background-size: cover;
+    background-position: center;
+    background-attachment: scroll; /* Cambia a 'fixed' si quieres un efecto parallax */
+    
+    /* Ajuste de altura y alineación */
+    min-height: 80vh; 
+    display: flex;
+    align-items: center;
+    color: #ffffff; /* Cambia el color base del texto a blanco */
+    padding-top: 80px; /* Espacio para que el navbar no tape el contenido */
+}
+
+/* Forzar que los textos internos sean blancos para contrastar */
+.hero-cursos .hero-title,
+.hero-cursos .hero-subtitle,
+.hero-cursos .hero-title-accent {
+    color: #ffffff !important;
+}
+
+.hero-cursos .hero-subtitle {
+    opacity: 0.9;
+}
+
+.title-blog-accent {
+    color: var(--color-primary);
+    font-style: italic;
+    font-weight: 800;
+    font-family: Georgia, 'Times New Roman', serif; /* Tipografía serif para dar un toque editorial */
+}
+
+/* Grid de tarjetas de blog */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-xl);
+}
+
+/* ============================================
+   TARJETA DE BLOG
+   ============================================ */
+
+.card-blog {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-text-white);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card-blog:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Imagen del artículo */
+.card-blog .card-image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+
+.card-blog .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-base);
+}
+
+.card-blog:hover .card-image img {
+    transform: scale(1.05);
+}
+
+/* Etiqueta de categoría */
+.card-tag {
+    margin-bottom: var(--spacing-md);
+}
+
+.card-tag span {
+    display: inline-block;
+    padding: 4px 12px;
+    background-color: var(--color-bg-alt);
+    color: var(--color-text-light);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Descripción del artículo */
+.card-description {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-lg);
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 3; /* Limitar a 3 líneas */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* ============================================
+   BLOQUE "PARA TU LINKEDIN"
+   ============================================ */
+
+.card-linkedin-tip {
+    background: #F0F9FF;
+    border-left: 4px solid #0EA5E9; /* Azul LinkedIn */
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    border-radius: 0 var(--border-radius) var(--border-radius);
+}
+
+.linkedin-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+}
+
+.linkedin-header i {
+    color: #0EA5E9;
+    font-size: var(--font-size-lg);
+}
+
+.linkedin-header span {
+    color: #0EA5E9;
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-linkedin-tip p {
+    color: var(--color-text-light);
+    font-style: italic;
+    font-size: var(--font-size-sm);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Botón secundario pequeño */
+.btn-sm {
+    padding: 10px 18px;
+    font-size: var(--font-size-sm);
+}
+
+/* Oculta los artículos que tengan esta clase */
+.card-hidden {
+    display: none !important;
+}
+
+/* Opcional: Una pequeña animación para que no aparezcan de golpe */
+.fade-in-card {
+    animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .title-blog-accent {
+        font-size: var(--font-size-3xl);
+    }
+    
+    .hero-blog {
+        padding-bottom: var(--spacing-2xl);
+    }
+    
+    .section {
+        padding: var(--spacing-2xl) 0;
+    }
+    
+    .card-linkedin-tip {
+        padding: var(--spacing-md);
+    }
+}

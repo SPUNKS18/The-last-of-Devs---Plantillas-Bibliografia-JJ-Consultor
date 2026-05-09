@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Zorrilla Green</title>
+    <meta name="description" content="[DESCRIPCIÓN GENERAL] — Libros y recursos fundamentales">
+    
+    <!-- Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts: Tipografía limpia y profesional -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Estilos de la plantilla -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ============================================
+         NAVIGATION BAR (Enlace activo: Bibliografía)
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">
+                <!-- CAMBIAR: Reemplazar src con logo de tu marca -->
+                <img src=assets/Logo.png alt="SUCooperative">
+            </a>
+            
+            <ul class="navbar-menu desktop-only">
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="podcast.html">Podcast</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+
+            <button class="navbar-toggle mobile-only" id="menu-toggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Menú móvil -->
+        <div class="mobile-menu" id="mobile-menu">
+            <button class="mobile-menu-close" id="menu-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="podcast.html">Podcast</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION (Enfoque en Bibliografía)
+         ============================================ -->
+    <header class="hero" id="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="assets/Fondo1.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    TU NUEVA VIDA<br>
+                    EMPIEZA AQUÍ
+                </h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================
+     SECCIÓN HISTORIA (Debajo del Hero)
+     ============================================ -->
+     <section class="section story-section">
+        <div class="container">
+            <!-- Bloque de Texto Centrado Impactante -->
+             <div class="story-intro">
+                <h2 class="story-highlight">
+                Una vida extraordinaria es aquella que se vive según tus propios términos, 
+                llena de significado y con un impacto increíble. Impulsado por la búsqueda 
+                de la excelencia y guiado por un profundo sentido de propósito, Tony Robbins 
+                ha inspirado a millones a soñar en grande y aspirar a lo más alto.
+                </h2>
+             </div>
+
+             <!-- Grid de dos columnas: Texto + Imagen -->
+             <div class="story-grid">
+                <div class="story-content">
+                    <p class="story-text">
+                        Como licenciado en Administración de Negocios Internacionales (Francia) poseo 
+                        conocimientos en diseño y evaluación de proyectos, product management y 
+                        planeamiento estratégico. He adquirido diversas experiencias comerciales 
+                        en sectores como energía, educación y salud participando de proyectos privados 
+                        y públicos en Francia, México y Perú.
+                    </p>
+                </div>
+                <div class="story-image-wrapper">
+                    <img src="assets/BBB1.png" alt=" " class="story-img">
+                </div>
+             </div>
+
+             <div class="story-grid">
+                <div class="story-content">
+                    <p class="story-text">
+                        En la vanguardia de la innovación y el liderazgo empresarial, actualmente 
+                        soy gerente en SUC CORPORATION SAC impulsando la gestión de proyectos de 
+                        consultoría en penetración de mercado con un enfoque en transformación digital 
+                        y desarrollo sostenible. 
+                    </p>
+                </div>
+                <div class="story-image-wrapper">
+                    <img src="assets/BBB2.png" alt=" " class="story-img">
+                </div>
+             </div>
+
+             <div class="story-grid">
+                <div class="story-content">
+                    <p class="story-text">
+                        Mi actual rol como Director en Hult Prize ESAN me permite fortalecer lazos 
+                        con la comunidad y fomentar el emprendimiento entre los jóvenes, haciendo 
+                        uso de mis competencias en relaciones públicas y comunicaciones de medios 
+                        sociales. En cada proyecto, mi objetivo es generar un impacto positivo, 
+                        combinando mi pasión por la tecnología y la innovación con un compromiso firme 
+                        hacia el desarrollo social y económico.
+                    </p>
+                </div>
+                <div class="story-image-wrapper">
+                    <img src="assets/BBB3.png" alt=" " class="story-img">
+                </div>
+             </div>
+        </div>
+     </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <!-- Columna 1: Logo y copyright -->
+                <div class="footer-col">
+                    <img src="assets/MiniLogo.png" alt="SUCooperative" class="footer-logo">
+                    <p class="footer-copyright">
+                        © 2026 SUCooperative. Todos los derechos reservados.
+                    </p>
+                    <p class="footer-credit">
+                        Plantilla creada por <strong>SUCooperative</strong>
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces rápidos -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Recursos</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Sobre mi</a></li>
+                        <li><a href="cursos.html">Cursos</a></li>
+                        <li><a href="podcast.html">Podcast</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Redes sociales -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Sígueme</h4>
+                    <div class="footer-social">
+                        <!-- CAMBIAR: URLs de redes sociales -->
+                        <a href="[URL_INSTAGRAM]" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="[URL_YOUTUBE]" target="_blank" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/diegozorrillagreen/" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript mínimo y funcional -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

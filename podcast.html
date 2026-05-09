@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podcast</title>
+    <meta name="description" content="Historias reales de amor y dinero desde puertas cerradas con parejas de todas las trayectorias que navegan el estrés financiero.">
+    
+    <!-- Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Estilos compartidos -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Estilos específicos de podcast -->
+    <link rel="stylesheet" href="css/podcast.css">
+</head>
+<body>
+
+    <!-- ============================================
+         NAVIGATION BAR (Enlace activo: Podcast)
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">
+                <img src="assets/Logo.png" alt=" ">
+            </a>
+            
+            <ul class="navbar-menu desktop-only">
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="podcast.html" class="active">Podcast</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+
+            <button class="navbar-toggle mobile-only" id="menu-toggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobile-menu">
+            <button class="mobile-menu-close" id="menu-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="podcast.html">Podcast</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION — PODCAST
+         ============================================ -->
+    <header class="hero hero-podcast" id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Money for Couples<br>
+                        <span class="hero-title-accent">with [NOMBRE AUTOR]</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        En mi podcast hablo con parejas de todos los orígenes mientras navegan el estrés financiero. 
+                        Escucha historias reales de amor y dinero desde puertas cerradas.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#episodios" class="btn btn-primary">
+                            <span>Explorar Podcasts</span>
+                            <i class="fas fa-arrow-down"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================
+         SECCIÓN: ÚLTIMO VIDEO
+         ============================================ -->
+    <section class="section latest-video-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-video section-icon"></i>
+                    Lo Último con [NOMBRE AUTOR]
+                </h2>
+            </div>
+
+            <div class="video-container">
+                <!-- CAMBIAR: URL del video embebido -->
+                <iframe 
+                    src="https://www.youtube.com/embed/SHbQQXPoSws" 
+                    title="Video del Podcast" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen
+                ></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN: TODOS LOS EPISODIOS
+         ============================================ -->
+    <section class="section section-alt" id="episodios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-list-ol section-icon"></i>
+                    Todos los Episodios
+                </h2>
+                <p class="section-subtitle">
+                    Historias reales que cambiarán tu perspectiva sobre el dinero
+                </p>
+            </div>
+
+            <div class="episodes-list">
+                
+                <!-- EPISODIO 1 -->
+                <article class="episode-card">
+                    <div class="episode-date">
+                        <i class="far fa-calendar-alt"></i>
+                        <span>Mayo 05, 2026</span>
+                    </div>
+                    <div class="episode-content">
+                        <h3 class="episode-number">Ep. 259</h3>
+                        <h4 class="episode-title">"We’re worth $1.5M but I refuse to buy new pants"</h4>
+                        <a href="[URL_EPISODIO_259]" target="_blank" class="episode-link">
+                            <span>Escuchar episodio</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- EPISODIO 2 -->
+                <article class="episode-card">
+                    <div class="episode-date">
+                        <i class="far fa-calendar-alt"></i>
+                        <span>Abr 28, 2026</span>
+                    </div>
+                    <div class="episode-content">
+                        <h3 class="episode-number">Ep. 258</h3>
+                        <h4 class="episode-title">"We had $900K. Now we’re $100K in debt"</h4>
+                        <a href="[URL_EPISODIO_258]" target="_blank" class="episode-link">
+                            <span>Escuchar episodio</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- EPISODIO 3 -->
+                <article class="episode-card">
+                    <div class="episode-date">
+                        <i class="far fa-calendar-alt"></i>
+                        <span>Abr 21, 2026</span>
+                    </div>
+                    <div class="episode-content">
+                        <h3 class="episode-number">Ep. 257</h3>
+                        <h4 class="episode-title">"We really want a house – but have $0 in savings"</h4>
+                        <a href="[URL_EPISODIO_257]" target="_blank" class="episode-link">
+                            <span>Escuchar episodio</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- EPISODIO 4 -->
+                <article class="episode-card">
+                    <div class="episode-date">
+                        <i class="far fa-calendar-alt"></i>
+                        <span>Abr 14, 2026</span>
+                    </div>
+                    <div class="episode-content">
+                        <h3 class="episode-number">Ep. 256</h3>
+                        <h4 class="episode-title">"We moved abroad for fun. Now we can’t afford to leave"</h4>
+                        <a href="[URL_EPISODIO_256]" target="_blank" class="episode-link">
+                            <span>Escuchar episodio</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Botón "Show more" (Visual, no funcional para evitar AJAX) -->
+            <div class="section-footer">
+                <a href="[URL_PODCAST_GENERAL]" target="_blank" class="btn btn-outline">
+                    <span>Ver todos los episodios</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/MiniLogo.png" alt="SUCooperative" class="footer-logo">
+                    <p class="footer-copyright">© 2025 SUCooperative. Todos los derechos reservados.</p>
+                    <p class="footer-credit">Plantilla creada por <strong>SUCooperative</strong></p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Recursos</h4>
+                    <ul class="footer-links">
+                        <!-- CAMBIO AQUÍ: biblio ahora es index.html -->
+                        <li><a href="index.html">Sobre mi</a></li>
+                        <li><a href="cursos.html">Cursos</a></li>
+                        <li><a href="podcast.html">Podcast</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Sígueme</h4>
+                    <div class="footer-social">
+                        <a href="[URL_INSTAGRAM]" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="[URL_YOUTUBE]" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/in/diegozorrillagreen/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript compartido -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

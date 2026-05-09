@@ -1,0 +1,243 @@
+{
+  "plantilla": {
+    "nombre": "Biblioteca Empresarial",
+    "version": "1.0",
+    "autor_plantilla": "[TU NOMBRE]",
+    "descripcion": "Estructura de datos para todas las páginas de la plantilla"
+  },
+  
+  "configuracion": {
+    "colores": {
+      "primario": "#FB4D30",
+      "secundario": "#333333",
+      "acento": "#F5EEE4"
+    },
+    "tipografia": {
+      "familia": "Inter",
+      "fuente_google": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    },
+    "paginas": [
+      "index.html",
+      "bibliografia.html",
+      "cursos.html",
+      "podcast.html",
+      "blog.html"
+    ]
+  },
+  
+  "secciones": [
+    {
+      "id": "biblioteca",
+      "titulo": "Bibliografía",
+      "icono": "fas fa-book",
+      "archivo": "bibliografia.html",
+      "recursos": [
+        {
+          "tipo": "libro",
+          "titulo": "I Will Teach You To Be Rich",
+          "descripcion": "El bestseller sobre finanzas personales que ha ayudado a millones a tomar control de su dinero.",
+          "imagen": "url-portada.jpg",
+          "url": "https://ejemplo.com/libro",
+          "badge": null
+        },
+        {
+          "tipo": "libro",
+          "titulo": "Money for Couples",
+          "descripcion": "Cómo hablar de dinero con tu pareja sin pelear y construir un futuro juntos.",
+          "imagen": "url-portada-2.jpg",
+          "url": "https://ejemplo.com/libro-2",
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "cursos",
+      "titulo": "Programas y Cursos",
+      "icono": "fas fa-graduation-cap",
+      "archivo": "cursos.html",
+      "subsecciones": [
+        {
+          "id": "populares",
+          "titulo": "Programas Populares",
+          "tipo_grid": "3-columnas-destacadas",
+          "recursos": [
+            {
+              "tipo": "curso",
+              "titulo": "Earnable",
+              "descripcion": "Aprende a ser tu propio jefe, hacer lo que amas y ganar más construyendo un negocio que paga mientras duermes.",
+              "imagen": "url-earnable.jpg",
+              "url": "https://ejemplo.com/earnable",
+              "badge": "Más Vendido",
+              "texto_boton": "Comenzar Hoy",
+              "destacado": true
+            },
+            {
+              "tipo": "curso",
+              "titulo": "Find Your Dream Job",
+              "descripcion": "Encuentra el trabajo que siempre quisiste — y gana todo lo que vales.",
+              "imagen": "url-dream-job.jpg",
+              "url": "https://ejemplo.com/dream-job",
+              "badge": null,
+              "texto_boton": "Descubre Cómo",
+              "destacado": true
+            },
+            {
+              "tipo": "curso",
+              "titulo": "Money Coaching con Ramit",
+              "descripcion": "Toma un atajo hacia la libertad financiera independientemente de tu nivel de ingresos con mi proceso probado.",
+              "imagen": "url-money-coaching.jpg",
+              "url": "https://ejemplo.com/money-coaching",
+              "badge": "Premium",
+              "tipo_badge": "gradiente-dorado",
+              "texto_boton": "Únete Ahora",
+              "destacado": true
+            }
+          ]
+        },
+        {
+          "id": "todos-los-programas",
+          "titulo": "Todos los Programas",
+          "tipo_grid": "3-columnas",
+          "comportamiento": "ver-mas",
+          "recursos": [
+            {
+              "tipo": "curso",
+              "titulo": "Mental Mastery",
+              "descripcion": "Aprende a enfrentar cada día con la energía, confianza y motivación que necesitas.",
+              "imagen": "url-mental-mastery.jpg",
+              "url": "https://ejemplo.com/mental-mastery",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": true
+            },
+            {
+              "tipo": "curso",
+              "titulo": "Success Triggers",
+              "descripcion": "Activa tu felicidad, confianza y éxito con mis marcos mentales listos para usar.",
+              "imagen": "url-success-triggers.jpg",
+              "url": "https://ejemplo.com/success-triggers",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": true
+            },
+            {
+              "tipo": "curso",
+              "titulo": "Call to Action",
+              "descripcion": "Aprende a escribir copy de ventas persuasivo tan convincente que tus clientes pensarán que les lees la mente.",
+              "imagen": "url-call-to-action.jpg",
+              "url": "https://ejemplo.com/call-to-action",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": true
+            },
+            {
+              "tipo": "curso",
+              "titulo": "6 Figure Consulting",
+              "descripcion": "Gana más como freelancer o consultor aprovechando mis secretos más avanzados.",
+              "imagen": "url-6-figure.jpg",
+              "url": "https://ejemplo.com/6-figure",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": true
+            },
+            {
+              "tipo": "curso",
+              "titulo": "Finisher's Formula",
+              "descripcion": "Descubre cómo adoptar cualquier hábito y cumplir tus objetivos.",
+              "imagen": "url-finishers.jpg",
+              "url": "https://ejemplo.com/finishers",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": true
+            },
+            {
+              "tipo": "curso",
+              "titulo": "Double Engine Growth",
+              "descripcion": "Aprovecha mis métodos probados para hacer crecer tu negocio a $1 millón por año.",
+              "imagen": "url-double-engine.jpg",
+              "url": "https://ejemplo.com/double-engine",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": true
+            },
+            {
+              "tipo": "curso",
+              "titulo": "How To Talk to Anybody",
+              "descripcion": "Supera tus barreras psicológicas y aprende a hablar para abrirte camino hacia el éxito.",
+              "imagen": "url-talk.jpg",
+              "url": "https://ejemplo.com/talk",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": false
+            },
+            {
+              "tipo": "curso",
+              "titulo": "Delegate and Done",
+              "descripcion": "Contrata y trabaja con un asistente virtual de confianza.",
+              "imagen": "url-delegate.jpg",
+              "url": "https://ejemplo.com/delegate",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": false
+            },
+            {
+              "tipo": "curso",
+              "titulo": "50 Proven Email Scripts",
+              "descripcion": "Usa scripts con un historial comprobado para obtener más dinero y conexiones importantes.",
+              "imagen": "url-email-scripts.jpg",
+              "url": "https://ejemplo.com/email-scripts",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": false
+            },
+            {
+              "tipo": "curso",
+              "titulo": "No-Stress Negotiation",
+              "descripcion": "Entra a tu próxima revisión de desempeño con una guía paso a paso para aumentar tu salario.",
+              "imagen": "url-negotiation.jpg",
+              "url": "https://ejemplo.com/negotiation",
+              "texto_boton": "Saber Más",
+              "visible_por_defecto": false
+            }
+          ]
+        }
+      ],
+      "cta_final": {
+        "titulo": "¿Sigues Esperando el Momento Perfecto?",
+        "descripcion": "Desbloquea tu potencial financiero con el Plan de Gasto Consciente de Ramit.",
+        "texto_boton": "Envíame el Plan (GRATIS)",
+        "tipo_formulario": "nombre-email"
+      }
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "fas fa-microphone",
+      "archivo": "podcast.html",
+      "recursos": [
+        {
+          "tipo": "episodio",
+          "titulo": "Cómo hablar de dinero en la primera cita",
+          "descripcion": "Ramit trabaja con una pareja que tiene deudas ocultas...",
+          "numero_episodio": "Ep. 142",
+          "url": "https://ejemplo.com/episodio-142"
+        }
+      ]
+    },
+    {
+      "id": "blog",
+      "titulo": "Blog — Para tu LinkedIn",
+      "icono": "fab fa-linkedin",
+      "archivo": "blog.html",
+      "recursos": [
+        {
+          "tipo": "articulo",
+          "titulo": "How Much Money Do Influencers Make?",
+          "descripcion": "Un influencer puede ganar entre $200 y $3,000 por post...",
+          "imagen": "url-articulo.jpg",
+          "url": "https://ejemplo.com/articulo",
+          "linkedin_tip": "Los influencers no ganan lo que crees. Aquí están los números reales por plataforma... 📊"
+        }
+      ]
+    }
+  ],
+  
+  "instrucciones_reutilizacion": {
+    "paso_1": "Copia la carpeta completa de la plantilla",
+    "paso_2": "Abre datos-ejemplo.json y reemplaza todos los [CAMBIAR] con tu contenido",
+    "paso_3": "Reemplaza las imágenes placeholder con las reales",
+    "paso_4": "Cambia los colores en css/styles.css editando las variables :root",
+    "paso_5": "Actualiza los enlaces del navbar y footer"
+  }
+}

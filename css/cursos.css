@@ -1,0 +1,175 @@
+/* ============================================
+   ESTILOS ESPECÍFICOS DE LA PÁGINA DE CURSOS
+   ============================================ */
+
+/* Hero específico para cursos con imagen de fondo */
+.hero-cursos {
+    /* El linear-gradient crea la capa oscura (overlay) */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('../assets/Fondo2.png'); /* Asegúrate de que la ruta sea correcta */
+    background-size: cover;
+    background-position: center;
+    background-attachment: scroll; /* Cambia a 'fixed' si quieres un efecto parallax */
+    
+    /* Ajuste de altura y alineación */
+    min-height: 80vh; 
+    display: flex;
+    align-items: center;
+    color: #ffffff; /* Cambia el color base del texto a blanco */
+    padding-top: 80px; /* Espacio para que el navbar no tape el contenido */
+}
+
+/* Forzar que los textos internos sean blancos para contrastar */
+.hero-cursos .hero-title,
+.hero-cursos .hero-subtitle,
+.hero-cursos .hero-title-accent {
+    color: #ffffff !important;
+}
+
+.hero-cursos .hero-subtitle {
+    opacity: 0.9;
+}
+
+/* Grid de tarjetas destacadas (populares) */
+.cards-grid-featured {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-2xl);
+}
+
+/* Tarjeta destacada */
+.card-featured {
+    border: 2px solid var(--color-primary);
+    box-shadow: var(--shadow-md);
+}
+
+.card-featured:hover {
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary-hover);
+}
+
+/* Badge Premium */
+.badge-premium {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    color: #333;
+}
+
+/* Tarjetas ocultas */
+.card-hidden {
+    display: none;
+}
+
+.card-hidden.visible {
+    display: flex;
+    animation: fadeInUp 0.5s ease forwards;
+}
+
+/* Animación para mostrar tarjetas */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sección CTA */
+.cta-section {
+    background: var(--color-secondary);
+    color: var(--color-text-white);
+    padding: var(--spacing-4xl) 0;
+}
+
+.cta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: center;
+}
+
+.cta-title {
+    font-size: var(--font-size-3xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-text-white);
+}
+
+.cta-subtitle {
+    font-size: var(--font-size-lg);
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: var(--spacing-2xl);
+    line-height: 1.8;
+}
+
+.cta-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.form-group input {
+    width: 100%;
+    padding: var(--spacing-md) var(--spacing-lg);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--border-radius);
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--color-text-white);
+    font-size: var(--font-size-base);
+    font-family: var(--font-family);
+    transition: all var(--transition-fast);
+}
+
+.form-group input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Botón full width */
+.btn-full {
+    width: 100%;
+    justify-content: center;
+}
+
+.cta-image img {
+    width: 100%;
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .cards-grid-featured {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .cta-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-image {
+        order: -1;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .cards-grid-featured {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-title {
+        font-size: var(--font-size-2xl);
+    }
+}
